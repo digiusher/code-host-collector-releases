@@ -1,0 +1,6 @@
+name: DigiUsher Code Host Collector
+description: Reads the pull requests, commits, git notes and CI data of this repository and sends them to DigiUsher.
+runs:
+  using: docker
+  # The release workflow sets the digest of the version's image.
+  image: docker://ghcr.io/digiusher/code-host-collector@sha256:a9e5a074265153c339813f86cab5775a2e0feb054488dd7608a2a3936470c17a
