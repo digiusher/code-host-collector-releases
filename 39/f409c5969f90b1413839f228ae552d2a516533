@@ -1,0 +1,19 @@
+README.md
+  s_fdbfb6594d1c5a::t_45c0e6ffae7999 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "39f409c5969f90b1413839f228ae552d2a516533",
+  "prompts": {},
+  "sessions": {
+    "s_fdbfb6594d1c5a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_fdbfb6594d1c5a",
+        "model": "unknown"
+      },
+      "human_author": "Gaganpreet Arora <me@gaganpreet.in>"
+    }
+  }
+}
